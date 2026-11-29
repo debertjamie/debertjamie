@@ -107,11 +107,11 @@ _"Everything we hear is an opinion, not a fact. Everything we see is a perspecti
 ## 📰 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#4](https://github.com/debertjamie/save-earth/pull/4) in [debertjamie/save-earth](https://github.com/debertjamie/save-earth)
-2. ❗ Opened issue [#2](https://github.com/debertjamie/hi-breathelab.id/issues/2) in [debertjamie/hi-breathelab.id](https://github.com/debertjamie/hi-breathelab.id)
-3. ❗ Opened issue [#1](https://github.com/debertjamie/hi-breathelab.id/issues/1) in [debertjamie/hi-breathelab.id](https://github.com/debertjamie/hi-breathelab.id)
-4. ℹ️ Labeled issue [#1](https://github.com/debertjamie/hi-breathelab.id/issues/1) in [debertjamie/hi-breathelab.id](https://github.com/debertjamie/hi-breathelab.id)
-5. ℹ️ Assigned issue [#1](https://github.com/debertjamie/hi-breathelab.id/issues/1) in [debertjamie/hi-breathelab.id](https://github.com/debertjamie/hi-breathelab.id)
+1. 🎉 Merged PR [#8](https://github.com/debertjamie/save-earth/pull/8) in [debertjamie/save-earth](https://github.com/debertjamie/save-earth)
+2. ℹ️ Labeled PR [#8](https://github.com/debertjamie/save-earth/pull/8) in [debertjamie/save-earth](https://github.com/debertjamie/save-earth)
+3. 💪 Opened PR [#8](https://github.com/debertjamie/save-earth/pull/8) in [debertjamie/save-earth](https://github.com/debertjamie/save-earth)
+4. ℹ️ Assigned PR [#8](https://github.com/debertjamie/save-earth/pull/8) in [debertjamie/save-earth](https://github.com/debertjamie/save-earth)
+5. 🎉 Merged PR [#4](https://github.com/debertjamie/save-earth/pull/4) in [debertjamie/save-earth](https://github.com/debertjamie/save-earth)
 <!--END_SECTION:activity-->
 
 ---
