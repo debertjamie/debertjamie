@@ -107,11 +107,11 @@ _"我活在世上，无非想要明白些道理，遇见些有趣的事。倘能
 ## 📰 Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#66](https://github.com/debertjamie/atmoguard/pull/66) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-2. 💪 Opened PR [#66](https://github.com/debertjamie/atmoguard/pull/66) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-3. ℹ️ Assigned PR [#66](https://github.com/debertjamie/atmoguard/pull/66) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-4. 🎉 Merged PR [#65](https://github.com/debertjamie/atmoguard/pull/65) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-5. 💪 Opened PR [#65](https://github.com/debertjamie/atmoguard/pull/65) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+1. ℹ️ Labeled PR [#68](https://github.com/debertjamie/atmoguard/pull/68) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+2. 💪 Opened PR [#68](https://github.com/debertjamie/atmoguard/pull/68) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+3. ℹ️ Assigned PR [#68](https://github.com/debertjamie/atmoguard/pull/68) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+4. 🎉 Merged PR [#66](https://github.com/debertjamie/atmoguard/pull/66) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+5. ℹ️ Labeled PR [#66](https://github.com/debertjamie/atmoguard/pull/66) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
 <!--END_SECTION:activity-->
 
 ---
