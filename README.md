@@ -107,11 +107,11 @@ _"Talk is cheap. Show me the code."_ — Linus Torvalds
 ## 📰 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#88](https://github.com/debertjamie/atmoguard/pull/88) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-2. ℹ️ Assigned PR [#88](https://github.com/debertjamie/atmoguard/pull/88) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-3. 💪 Opened PR [#88](https://github.com/debertjamie/atmoguard/pull/88) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-4. 🎉 Merged PR [#87](https://github.com/debertjamie/atmoguard/pull/87) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-5. ℹ️ Assigned PR [#87](https://github.com/debertjamie/atmoguard/pull/87) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+1. 💪 Opened PR [#189](https://github.com/gigahidjrikaaa/DTETI-Kampus-SuperApp/pull/189) in [gigahidjrikaaa/DTETI-Kampus-SuperApp](https://github.com/gigahidjrikaaa/DTETI-Kampus-SuperApp)
+2. 🎉 Merged PR [#88](https://github.com/debertjamie/atmoguard/pull/88) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+3. ℹ️ Assigned PR [#88](https://github.com/debertjamie/atmoguard/pull/88) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+4. 💪 Opened PR [#88](https://github.com/debertjamie/atmoguard/pull/88) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+5. 🎉 Merged PR [#87](https://github.com/debertjamie/atmoguard/pull/87) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
 <!--END_SECTION:activity-->
 
 ---
