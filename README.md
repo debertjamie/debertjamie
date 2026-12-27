@@ -107,11 +107,11 @@ _"Everything we hear is an opinion, not a fact. Everything we see is a perspecti
 ## 📰 Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-2. ❗ Opened issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-3. ℹ️ Assigned issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-4. 💪 Opened PR [#189](https://github.com/gigahidjrikaaa/DTETI-Kampus-SuperApp/pull/189) in [gigahidjrikaaa/DTETI-Kampus-SuperApp](https://github.com/gigahidjrikaaa/DTETI-Kampus-SuperApp)
-5. 🎉 Merged PR [#88](https://github.com/debertjamie/atmoguard/pull/88) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+1. 🔒 Closed issue [#1](https://github.com/debertjamie/hi-breathelab.id/issues/1) in [debertjamie/hi-breathelab.id](https://github.com/debertjamie/hi-breathelab.id)
+2. ℹ️ Labeled issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+3. ❗ Opened issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+4. ℹ️ Assigned issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+5. 💪 Opened PR [#189](https://github.com/gigahidjrikaaa/DTETI-Kampus-SuperApp/pull/189) in [gigahidjrikaaa/DTETI-Kampus-SuperApp](https://github.com/gigahidjrikaaa/DTETI-Kampus-SuperApp)
 <!--END_SECTION:activity-->
 
 ---
