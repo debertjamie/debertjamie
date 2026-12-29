@@ -107,11 +107,11 @@ _"The only way to go fast is to go well."_ — Robert C. Martin
 ## 📰 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1](https://github.com/debertjamie/hi-breathelab.id/issues/1) in [debertjamie/hi-breathelab.id](https://github.com/debertjamie/hi-breathelab.id)
-2. ℹ️ Labeled issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-3. ❗ Opened issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-4. ℹ️ Assigned issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-5. 💪 Opened PR [#189](https://github.com/gigahidjrikaaa/DTETI-Kampus-SuperApp/pull/189) in [gigahidjrikaaa/DTETI-Kampus-SuperApp](https://github.com/gigahidjrikaaa/DTETI-Kampus-SuperApp)
+1. ℹ️ Labeled PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+2. 💪 Opened PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+3. ℹ️ Assigned PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+4. 🔒 Closed issue [#1](https://github.com/debertjamie/hi-breathelab.id/issues/1) in [debertjamie/hi-breathelab.id](https://github.com/debertjamie/hi-breathelab.id)
+5. ℹ️ Labeled issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
 <!--END_SECTION:activity-->
 
 ---
