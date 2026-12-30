@@ -107,11 +107,11 @@ _"Orang boleh pandai setinggi langit, tapi selama ia tidak menulis, ia akan hila
 ## 📰 Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-2. 💪 Opened PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-3. ℹ️ Assigned PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-4. 🔒 Closed issue [#1](https://github.com/debertjamie/hi-breathelab.id/issues/1) in [debertjamie/hi-breathelab.id](https://github.com/debertjamie/hi-breathelab.id)
-5. ℹ️ Labeled issue [#1](https://github.com/debertjamie/debertjamie.com/issues/1) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+1. 🗣 Commented on [#100](https://github.com/debertjamie/atmoguard/pull/100#issuecomment-8228210300) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+2. 🗣 Commented on [#99](https://github.com/debertjamie/atmoguard/pull/99#issuecomment-8227946865) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
+3. ℹ️ Labeled PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+4. 💪 Opened PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+5. ℹ️ Assigned PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
 <!--END_SECTION:activity-->
 
 ---
