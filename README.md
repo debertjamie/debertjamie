@@ -34,7 +34,7 @@ me.say_hi()
 - 🔭 I'm currently studying at **Universitas Gadjah Mada**, Yogyakarta
 - 🌱 Currently learning **cloud computing**, **human-computer interaction**, and a bit of **AI**
 - ✨ Fun fact: 我会说华语，嘛會晓講閩南語
-- 📄 Check out my <a href="https://debertjamie.com/CV_Debert_Jamie_Chanderson.pdf">CV here</a>.
+- 📄 Check out my <a href="https://debertjamie.com/l/cv">CV here</a>.
 
 <div align="center">
 
