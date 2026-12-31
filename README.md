@@ -107,11 +107,11 @@ _"生活是种律动，须有光有影，有左有右，有晴有雨，滋味就
 ## 📰 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#100](https://github.com/debertjamie/atmoguard/pull/100#issuecomment-8228210300) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-2. 🗣 Commented on [#99](https://github.com/debertjamie/atmoguard/pull/99#issuecomment-8227946865) in [debertjamie/atmoguard](https://github.com/debertjamie/atmoguard)
-3. ℹ️ Labeled PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-4. 💪 Opened PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
-5. ℹ️ Assigned PR [#2](https://github.com/debertjamie/debertjamie.com/pull/2) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+1. ℹ️ Labeled issue [#1](https://github.com/debertjamie/efc/issues/1) in [debertjamie/efc](https://github.com/debertjamie/efc)
+2. ❗ Opened issue [#1](https://github.com/debertjamie/efc/issues/1) in [debertjamie/efc](https://github.com/debertjamie/efc)
+3. ℹ️ Assigned issue [#1](https://github.com/debertjamie/efc/issues/1) in [debertjamie/efc](https://github.com/debertjamie/efc)
+4. ❌ Closed PR [#6](https://github.com/debertjamie/debertjamie.com/pull/6) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
+5. ❌ Closed PR [#8](https://github.com/debertjamie/debertjamie.com/pull/8) in [debertjamie/debertjamie.com](https://github.com/debertjamie/debertjamie.com)
 <!--END_SECTION:activity-->
 
 ---
